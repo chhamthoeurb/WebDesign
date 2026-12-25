@@ -1,0 +1,132 @@
+/* =========================================================
+   landing.css — Typography System (Chapter 13 Lab)
+   ========================================================= */
+
+/* ---------- 1. Typography tokens ---------- */
+:root {
+    /* Font families */
+    --font-heading: "Poppins", "Segoe UI", Arial, sans-serif;
+    --font-body: "Inter", Arial, sans-serif;
+    --font-quote: "Lora", Georgia, serif;
+    --font-khmer: "Noto Sans Khmer", "Khmer OS Siemreap", sans-serif;
+
+    /* Type scale៖ ratio 1.25 ពី 1rem (16px) */
+    --fs-sm: 0.8rem;     /* 12.8px */
+    --fs-base: 1rem;     /* 16px   */
+    --fs-md: 1.25rem;    /* 20px   */
+    --fs-lg: 1.563rem;   /* 25px   */
+    --fs-xl: 1.953rem;   /* 31px   */
+    --fs-hero: clamp(2rem, 5vw, 3.052rem);   /* 32px → 49px តាមទទឹងអេក្រង់ */
+
+    /* Colors */
+    --ink: #1B263B;
+    --muted: #5C6B7A;
+    --brand: #0D47A1;
+    --accent: #FF8F00;
+}
+
+/* ---------- 2. Base ---------- */
+html {
+    font-size: 100%;            /* គោរពការកំណត់ទំហំអក្សររបស់អ្នកប្រើ */
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--fs-base);
+    line-height: 1.6;
+    color: var(--ink);
+    background-color: #FFFFFF;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+    color: var(--brand);
+    margin: 0 0 0.5em;
+}
+
+h1 { font-size: var(--fs-hero); font-weight: 800; letter-spacing: -0.5px; }
+h2 { font-size: var(--fs-xl); font-weight: 800; }
+h3 { font-size: var(--fs-md); font-weight: 600; }
+
+p { margin: 0 0 1em; }
+
+a {
+    color: var(--brand);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+/* ---------- 3. Hero ---------- */
+.hero {
+    padding: 48px 32px;
+    text-align: center;
+    background-image: linear-gradient(160deg, #E3F2FD, #FFF8E1);
+}
+
+.eyebrow {
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent);
+}
+
+.lead {
+    max-width: 52ch;
+    margin: 0 auto 1.5em;
+    font-size: var(--fs-md);
+    color: var(--muted);
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #FFFFFF;
+    background-color: var(--brand);
+}
+
+/* ---------- 4. Content ---------- */
+main {
+    max-width: 65ch;            /* ប្រវែងបន្ទាត់ ~65 តួអក្សរ */
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+blockquote {
+    margin: 32px 0;
+    padding: 16px 24px;
+    border-left: 5px solid var(--accent);
+    font-family: var(--font-quote);
+    font-style: italic;
+    font-size: var(--fs-md);
+}
+
+cite {
+    display: block;
+    font-family: var(--font-body);
+    font-style: normal;
+    font-size: var(--fs-sm);
+    color: var(--muted);
+}
+
+/* អក្សរខ្មែរ៖ Font ខ្មែរ និង line-height ធំជាង */
+.km {
+    font-family: var(--font-khmer);
+    line-height: 1.9;
+}
+
+.km h2 {
+    font-family: var(--font-khmer);
+    line-height: 1.6;
+}
+
+.small {
+    font-size: var(--fs-sm);
+    color: var(--muted);
+}

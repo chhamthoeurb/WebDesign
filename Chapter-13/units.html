@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>px, em and rem</title>
+    <link rel="stylesheet" href="css/units.css">
+</head>
+<body>
+    <!-- em គុណបន្តគ្នា (Compound) ពេល Element នៅក្នុងគ្នា -->
+    <div class="em-box">em parent 1.25em
+        <div class="em-box">child 1.25em
+            <div class="em-box">grandchild 1.25em — getting big!</div>
+        </div>
+    </div>
+
+    <!-- rem គិតតែពី <html> ជានិច្ច -->
+    <div class="rem-box">rem parent 1.25rem
+        <div class="rem-box">child 1.25rem
+            <div class="rem-box">grandchild 1.25rem — same size</div>
+        </div>
+    </div>
+</body>
+</html>

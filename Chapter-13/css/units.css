@@ -1,0 +1,7 @@
+/* css/units.css — em ធៀបនឹង rem */
+html { font-size: 16px; }
+body { margin: 0; padding: 16px; font-family: Arial, sans-serif; display: flex; gap: 16px; }
+.em-box, .rem-box { padding: 8px 10px; margin-top: 6px; border-radius: 8px; }
+.em-box  { font-size: 1.25em;  border: 2px solid #E65100; background-color: rgba(230, 81, 0, 0.06); }  /* 20 → 25 → 31px */
+.rem-box { font-size: 1.25rem; border: 2px solid #1565C0; background-color: rgba(21, 101, 192, 0.06); } /* 20 → 20 → 20px */
+body > div { flex: 1; }

@@ -1,0 +1,14 @@
+/* css/text.css — Text Properties */
+html { font-size: 16px; }   /* 1rem = 16px */
+body { margin: 0; padding: 16px 20px; font-family: Arial, sans-serif; color: #263238; }
+p { margin: 6px 0; padding: 8px 12px; border-left: 4px solid #CFD8DC; background-color: #FAFAFA; }
+
+.size       { font-size: 1.5rem; }
+.weight     { font-weight: 800; }
+.style      { font-style: italic; }
+.align      { text-align: center; }
+.spacing    { letter-spacing: 3px; }
+.transform  { text-transform: uppercase; }
+.decoration { text-decoration: underline wavy #E65100; }
+.shadow     { font-size: 1.4rem; font-weight: bold; color: #0D47A1; text-shadow: 2px 2px 0 #FFB300; }
+.line       { line-height: 1.8; max-width: 420px; }

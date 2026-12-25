@@ -1,0 +1,31 @@
+/* css/fonts.css — font-family និង Font Stack */
+body {
+    margin: 0;
+    padding: 20px;
+    color: #263238;
+    /* Font Stack៖ សាកល្បងពីឆ្វេងទៅស្តាំ ; ចុងក្រោយជា Generic family */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1, h2 { color: #0D47A1; }
+h2 { margin-top: 24px; font-size: 18px; }
+p { margin: 8px 0; padding: 10px 14px; border-radius: 8px; background-color: #F5F7FA; font-size: 18px; }
+
+/* Web-safe fonts (មាននៅលើកុំព្យូទ័រភាគច្រើន) */
+.sans  { font-family: Arial, Helvetica, sans-serif; }
+.serif { font-family: Georgia, "Times New Roman", serif; }
+.mono  { font-family: "Courier New", Courier, monospace; }
+
+/* Web fonts (ទាញយកពី Google Fonts) */
+.poppins { font-family: "Poppins", sans-serif; font-weight: 800; }
+.lora    { font-family: "Lora", Georgia, serif; }
+.khmer   { font-family: "Noto Sans Khmer", "Khmer OS Siemreap", sans-serif; line-height: 1.9; }
+
+/* @font-face៖ ប្រើ File Font ផ្ទាល់ខ្លួន (ដាក់ក្នុង Folder fonts/)
+@font-face {
+    font-family: "Kantumruy";
+    src: url("../fonts/kantumruy.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+*/
