@@ -1,0 +1,41 @@
+/* css/breakpoints.css — Mobile-first breakpoints */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; font-family: Arial, sans-serif; }
+
+.indicator::before {
+    display: block;
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #FFFFFF;
+    content: "Mobile (< 576px) · 1 column";
+    background-color: #C62828;
+}
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.box { padding: 18px; border-radius: 8px; text-align: center; font-weight: bold; background-color: #ECEFF1; }
+
+/* Large phone ≥ 576px */
+@media (min-width: 576px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .indicator::before { content: "Large phone (≥ 576px) · 2 columns"; background-color: #EF6C00; }
+}
+
+/* Tablet ≥ 768px */
+@media (min-width: 768px) {
+    .grid { grid-template-columns: repeat(3, 1fr); }
+    .indicator::before { content: "Tablet (≥ 768px) · 3 columns"; background-color: #2E7D32; }
+}
+
+/* Desktop ≥ 1024px */
+@media (min-width: 1024px) {
+    .grid { grid-template-columns: repeat(4, 1fr); }
+    .indicator::before { content: "Desktop (≥ 1024px) · 4 columns"; background-color: #1565C0; }
+}
+
+/* Large desktop ≥ 1280px */
+@media (min-width: 1280px) {
+    body { max-width: 1200px; margin-inline: auto; }
+    .indicator::before { content: "Large desktop (≥ 1280px) · max-width 1200px"; background-color: #6A1B9A; }
+}

@@ -1,0 +1,12 @@
+/* css/buggy.css — មាន Bug Responsive ៥ (រកវាក្នុង DevTools) */
+body { margin: 0; font-family: Arial, sans-serif; color: #263238; }
+.top { display: flex; justify-content: space-between; padding: 12px 16px; background-color: #263238; color: #FFFFFF; }
+.top a { color: #CFD8DC; font-size: 12px; }               /* Bug 5: Tap targets តូចពេក */
+
+.banner { width: 100vw; padding: 20px; background-color: #FFB300; }   /* Bug 1: 100vw + padding → លើសទទឹង */
+.wrap { padding: 16px; }
+.photo { width: 1200px; }                                  /* Bug 2: រូបភាពទទឹងថេរ */
+a { color: #1565C0; }                                      /* Bug 3: URL វែង មិនបំបែក */
+table { border-collapse: collapse; }                       /* Bug 4: Table ធំជាងអេក្រង់ */
+th, td { padding: 10px 18px; border: 1px solid #CFD8DC; white-space: nowrap; }
+.actions a { margin-right: 4px; font-size: 12px; }

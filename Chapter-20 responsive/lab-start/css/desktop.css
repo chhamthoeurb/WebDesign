@@ -1,0 +1,38 @@
+/* desktop.css — រចនាសម្រាប់តែ Desktop (Lab Start)
+   បញ្ហា៖ ទទឹងថេរ px, font-size ថេរ, គ្មាន Media Query, គ្មាន wrap */
+body { margin: 0; font-family: Arial, sans-serif; color: #263238; }
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1100px;                 /* ✗ ទទឹងថេរ */
+    margin: 0 auto;
+    padding: 20px 0;
+}
+.logo { font-size: 26px; font-weight: bold; color: #263238; text-decoration: none; }
+.logo span { color: #E65100; }
+.nav a { margin-left: 32px; font-size: 18px; color: #546E7A; text-decoration: none; }
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 1100px;                 /* ✗ */
+    margin: 0 auto;
+    padding: 40px 0;
+}
+.hero-text { width: 520px; }       /* ✗ */
+.hero h1 { font-size: 54px; margin: 0 0 16px; }   /* ✗ ធំពេកលើទូរស័ព្ទ */
+.hero p { font-size: 20px; }
+.hero img { width: 540px; }        /* ✗ រូបភាពថេរ */
+.btn { display: inline-block; padding: 14px 28px; border-radius: 10px; color: #FFFFFF; background-color: #E65100; text-decoration: none; }
+
+.tours { width: 1100px; margin: 0 auto; padding: 40px 0; }
+.tour-list { display: flex; gap: 30px; }          /* ✗ គ្មាន flex-wrap */
+.tour { width: 346px; flex-shrink: 0; }          /* ✗ */
+.tour img { width: 346px; height: 220px; object-fit: cover; border-radius: 12px; }
+.tour h3 { margin: 12px 0 4px; }
+.tour p { margin: 0; color: #78909C; }
+
+.footer { padding: 24px; text-align: center; color: #FFFFFF; background-color: #263238; }

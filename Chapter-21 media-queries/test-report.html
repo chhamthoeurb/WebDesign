@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Test Report</title>
+    <link rel="stylesheet" href="css/report.css">
+</head>
+<body>
+    <main class="report">
+        <header class="report-head">
+            <h1>Responsive Test Report</h1>
+            <p>Website: <b>Mekong Market homepage</b> · Tester: Sok Dara · Date: 03/12/2026</p>
+        </header>
+
+        <!-- ឧបករណ៍ដែលតេស្ត -->
+        <section>
+            <h2>1. Devices and widths</h2>
+            <div class="devices">
+                <div class="device"><span>📱</span><b>Mobile</b><small>360 × 800 · 375 × 667</small></div>
+                <div class="device"><span>📲</span><b>Tablet</b><small>768 × 1024 · 820 × 1180</small></div>
+                <div class="device"><span>💻</span><b>Desktop</b><small>1366 × 768 · 1920 × 1080</small></div>
+            </div>
+        </section>
+
+        <!-- Checklist៖ ✓ = ល្អ, ✗ = មានបញ្ហា, ? = មិនទាន់តេស្ត -->
+        <section>
+            <h2>2. Checklist</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Check</th><th>Mobile</th><th>Tablet</th><th>Desktop</th></tr></thead>
+                    <tbody>
+                        <tr><td>No horizontal scroll</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+                        <tr><td>Text readable without zoom (≥ 16px)</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+                        <tr><td>Images fit and are sharp</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+                        <tr><td>Navigation works (☰ opens/closes)</td><td class="bad">✗</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+                        <tr><td>Tap targets ≥ 44px</td><td class="bad">✗</td><td class="ok">✓</td><td class="na">—</td></tr>
+                        <tr><td>Forms usable (keyboard type, labels)</td><td class="todo">?</td><td class="todo">?</td><td class="ok">✓</td></tr>
+                        <tr><td>Landscape orientation</td><td class="todo">?</td><td class="todo">?</td><td class="na">—</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- បញ្ហាដែលរកឃើញ -->
+        <section>
+            <h2>3. Issues found</h2>
+            <ol class="issues">
+                <li><b>Mobile:</b> menu button does not close after choosing a link. <em>Fix: close menu on link click.</em></li>
+                <li><b>Mobile:</b> footer links only 24px high. <em>Fix: padding + min-height 44px.</em></li>
+                <li class="todo-item">… (add your own)</li>
+            </ol>
+        </section>
+    </main>
+</body>
+</html>

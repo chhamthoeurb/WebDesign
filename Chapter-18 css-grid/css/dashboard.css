@@ -1,0 +1,236 @@
+/* =========================================================
+   dashboard.css — Dashboard Layout (Chapter 18 Lab)
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #1E293B;
+    background-color: #F1F5F9;
+}
+
+/* ---------- 1. App shell៖ Grid ពីរជួរឈរ ពីរជួរដេក ---------- */
+.app {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: 64px 1fr;
+    grid-template-areas:
+        "sidebar topbar"
+        "sidebar content";
+    min-height: 100vh;
+}
+
+.sidebar { grid-area: sidebar; }
+.topbar  { grid-area: topbar; }
+.content { grid-area: content; }
+
+/* ---------- 2. Sidebar ---------- */
+.sidebar {
+    padding: 20px 14px;
+    color: #CBD5E1;
+    background-color: #0F172A;
+}
+
+.logo {
+    margin-bottom: 24px;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+.logo b {
+    color: #38BDF8;
+}
+
+.sidebar nav {
+    display: grid;            /* Links ជាជួរឈរ ជាមួយ gap */
+    gap: 4px;
+}
+
+.sidebar a {
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: #CBD5E1;
+    text-decoration: none;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+    color: #FFFFFF;
+    background-color: #1E293B;
+}
+
+/* ---------- 3. Topbar (Flexbox ក្នុង Grid) ---------- */
+.topbar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 24px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.topbar input {
+    margin-left: auto;
+    width: 240px;
+    padding: 8px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+}
+
+.user {
+    display: grid;
+    place-items: center;      /* ដាក់កណ្តាល (Grid shorthand) */
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-weight: bold;
+    color: #FFFFFF;
+    background-color: #E65100;
+}
+
+/* ---------- 4. Content៖ Grid 4 ជួរឈរ ---------- */
+.content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: min-content;
+    gap: 20px;
+    padding: 24px;
+}
+
+.kpi,
+.panel {
+    padding: 18px;
+    border-radius: 14px;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.kpi p {
+    margin: 0;
+    font-size: 13px;
+    color: #64748B;
+}
+
+.kpi strong {
+    display: block;
+    margin: 6px 0;
+    font-size: 26px;
+}
+
+.up   { color: #16A34A; font-size: 13px; font-weight: bold; }
+.down { color: #DC2626; font-size: 13px; font-weight: bold; }
+
+.panel h2 {
+    margin: 0 0 14px;
+    font-size: 16px;
+}
+
+/* ការដាក់ Panels តាម Grid Lines */
+.chart  { grid-column: span 3; }       /* 3 ជួរឈរ */
+.top    { grid-column: span 1; }
+.orders { grid-column: 1 / -1; }       /* ពេញទទឹង */
+
+/* Bar chart សាមញ្ញ ដោយ Grid */
+.bars {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    align-items: end;
+    gap: 12px;
+    height: 180px;
+}
+
+.bars div {
+    position: relative;
+    height: var(--h);
+    border-radius: 6px 6px 0 0;
+    background-image: linear-gradient(#38BDF8, #0284C7);
+}
+
+.bars span {
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 12px;
+    color: #64748B;
+}
+
+.top ol {
+    margin: 0;
+    padding-left: 20px;
+    line-height: 2.2;
+}
+
+.top b {
+    float: right;
+    color: #0284C7;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 10px 8px;
+    text-align: left;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+th {
+    color: #64748B;
+    font-weight: normal;
+}
+
+.tag {
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.paid { color: #166534; background-color: #DCFCE7; }
+.wait { color: #92400E; background-color: #FEF3C7; }
+
+/* ---------- 5. Tablet (< 1000px) ---------- */
+@media (max-width: 999px) {
+    .content { grid-template-columns: repeat(2, 1fr); }
+    .chart,
+    .top { grid-column: 1 / -1; }
+}
+
+/* ---------- 6. Mobile (< 700px)៖ Sidebar ទៅខាងលើ ---------- */
+@media (max-width: 699px) {
+    .app {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr;
+        grid-template-areas:
+            "topbar"
+            "sidebar"
+            "content";
+    }
+
+    .sidebar { padding: 8px 12px; }
+    .logo { display: none; }
+    .sidebar nav {
+        grid-auto-flow: column;    /* Links ជាជួរដេក */
+        overflow-x: auto;
+    }
+    .sidebar a { white-space: nowrap; font-size: 13px; }
+
+    .topbar input { display: none; }
+    .topbar .user { margin-left: auto; }
+    .content { padding: 14px; gap: 12px; }
+}

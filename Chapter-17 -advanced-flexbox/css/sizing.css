@@ -1,0 +1,20 @@
+/* css/sizing.css — flex-grow, flex-shrink, flex-basis */
+.box { display: flex; gap: 8px; }
+
+/* flex-grow៖ ចែកចន្លោះទំនេរ (Free space) តាមសមាមាត្រ */
+.g0 { flex-grow: 0; }   /* មិនធំឡើង */
+.g1 { flex-grow: 1; }   /* ទទួល 1 ចំណែក */
+.g2 { flex-grow: 2; }   /* ទទួល 2 ចំណែក */
+
+/* flex-shrink៖ រួញពេលចន្លោះមិនគ្រប់ */
+.small { width: 420px; }
+.small .item { flex-basis: 180px; }
+.s1 { flex-shrink: 1; }  /* រួញបាន (លំនាំដើម) */
+.s0 { flex-shrink: 0; }  /* មិនរួញ ; នៅ 180px */
+
+/* flex-basis៖ ទំហំចាប់ផ្តើម មុនពេល grow/shrink */
+.b100 { flex-basis: 100px; }
+.b200 { flex-basis: 200px; }
+
+/* flex: 1 = flex: 1 1 0% — ជួរឈរទទឹងស្មើគ្នា ទោះអត្ថបទវែងខ្លី */
+.f1 { flex: 1; }

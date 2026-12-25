@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Basics</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <link rel="stylesheet" href="css/intro.css">
+</head>
+<body>
+    <h2>grid-template-columns: 1fr 1fr 1fr — 3 equal columns</h2>
+    <div class="grid g1">
+        <div class="cell">1</div><div class="cell">2</div><div class="cell">3</div>
+        <div class="cell">4</div><div class="cell">5</div><div class="cell">6</div>
+    </div>
+
+    <h2>grid-template-columns: 200px 1fr 2fr</h2>
+    <div class="grid g2">
+        <div class="cell">200px</div><div class="cell">1fr</div><div class="cell">2fr</div>
+    </div>
+
+    <h2>repeat(4, 1fr) + grid-template-rows: 60px 100px + gap: 12px 20px</h2>
+    <div class="grid g3">
+        <div class="cell">1</div><div class="cell">2</div><div class="cell">3</div><div class="cell">4</div>
+        <div class="cell">5</div><div class="cell">6</div><div class="cell">7</div><div class="cell">8</div>
+    </div>
+</body>
+</html>

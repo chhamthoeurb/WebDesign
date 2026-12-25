@@ -1,0 +1,31 @@
+/* css/responsive.css — Responsive ដោយ flex-wrap + flex-basis */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; font-family: Arial, sans-serif; color: #263238; background-color: #F5F7FA; }
+h1, h2 { margin: 0 0 6px; }
+p { margin: 0; }
+
+/* Content + Sidebar៖ ក្បែរគ្នាលើអេក្រង់ធំ ; ធ្លាក់ចុះលើអេក្រង់តូច */
+.layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.content { flex: 3 1 400px; padding: 20px; border-radius: 12px; background-color: #FFFFFF; }
+.sidebar { flex: 1 1 220px; padding: 20px; border-radius: 12px; background-color: #E3F2FD; }
+
+/* Features៖ ៤ → ២ → ១ ជួរឈរ ដោយស្វ័យប្រវត្តិ */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+}
+.feature {
+    flex: 1 1 180px;          /* យ៉ាងតិច 180px ; ធំឡើងបំពេញជួរ */
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #FFFFFF;
+    background-color: #00897B;
+}

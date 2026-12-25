@@ -1,0 +1,19 @@
+/* css/lines.css — ដាក់ Items តាម Grid Lines */
+.board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 90px 90px 70px;
+    gap: 10px;
+}
+
+/* A៖ ពីបន្ទាត់ឈរ 1 ដល់ 4 = 3 ជួរឈរ */
+.hero { grid-column: 1 / 4; }
+
+/* B៖ ជួរឈរទី 4 ; ពីបន្ទាត់ដេក 1 ដល់ 3 = 2 ជួរដេក */
+.side { grid-column: 4; grid-row: 1 / 3; }
+
+/* C៖ span 2 = លាតពីរជួរឈរ ពីកន្លែងដែលវាធ្លាក់ */
+.wide { grid-column: span 2; }
+
+/* E៖ -1 = បន្ទាត់ចុងក្រោយ ; ពេញទទឹងជានិច្ច */
+.full { grid-column: 1 / -1; }

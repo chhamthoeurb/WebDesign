@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>align-self and order</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <style>
+        .box { display: flex; gap: 8px; height: 120px; align-items: flex-start; }
+
+        /* align-self៖ Item មួយមិនធ្វើតាម align-items របស់ Container */
+        .self-center  { align-self: center; }
+        .self-end     { align-self: flex-end; }
+        .self-stretch { align-self: stretch; }
+
+        /* order៖ ប្តូរលំដាប់ដែលមើលឃើញ (លំនាំដើម 0) */
+        .ordered { height: auto; }
+        .first { order: -1; }
+        .last  { order: 1; }
+    </style>
+</head>
+<body>
+    <h2>align-items: flex-start + align-self on items 2, 3, 4</h2>
+    <div class="box">
+        <div class="item">1 start</div>
+        <div class="item self-center">2 center</div>
+        <div class="item self-end">3 end</div>
+        <div class="item self-stretch">4 stretch</div>
+    </div>
+
+    <h2>order: HTML is A B C D — C has order -1, A has order 1</h2>
+    <div class="box ordered">
+        <div class="item last">A (order 1)</div>
+        <div class="item">B</div>
+        <div class="item first">C (order -1)</div>
+        <div class="item">D</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TukTour — Responsive</title>
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="#">Tuk<span>Tour</span></a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰</button>
+        <nav class="nav" id="nav">
+            <a href="#">Tours</a>
+            <a href="#">Prices</a>
+            <a href="#">Reviews</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Discover Phnom Penh by tuk-tuk</h1>
+            <p>Half-day tours with local guides. Coffee, markets, temples and the riverside.</p>
+            <a class="btn" href="#tours">Book a tour</a>
+        </div>
+        <img src="images/hero.svg" alt="Tour illustration">
+    </section>
+
+    <section class="tours" id="tours">
+        <h2>Popular tours</h2>
+        <div class="tour-list">
+            <article class="tour"><img src="images/coffee.svg" alt="Coffee"><h3>Coffee &amp; Markets</h3><p>3 hours · $25</p></article>
+            <article class="tour"><img src="images/angkor.svg" alt="Temple"><h3>Temples &amp; Palace</h3><p>4 hours · $30</p></article>
+            <article class="tour"><img src="images/pepper.svg" alt="Food"><h3>Street Food Night</h3><p>3 hours · $28</p></article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 TukTour · Phnom Penh · 012 345 678</p>
+    </footer>
+
+    <script src="js/menu.js"></script>
+</body>
+</html>

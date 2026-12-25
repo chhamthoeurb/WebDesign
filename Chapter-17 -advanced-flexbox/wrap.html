@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex-wrap</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <style>
+        /* Items ទទឹង 140px ៦ ធាតុ ក្នុង Container 480px */
+        .box { display: flex; gap: 8px; width: 480px; }
+        .item { width: 140px; flex-shrink: 0; }
+        .box.shrink .item { flex-shrink: 1; }
+    </style>
+</head>
+<body>
+    <h2>flex-wrap: nowrap (default) + flex-shrink: 0 → overflow</h2>
+    <div class="box" style="flex-wrap: nowrap;">
+        <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+        <div class="item">4</div><div class="item">5</div><div class="item">6</div>
+    </div>
+
+    <h2>flex-wrap: wrap → new lines</h2>
+    <div class="box" style="flex-wrap: wrap;">
+        <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+        <div class="item">4</div><div class="item">5</div><div class="item">6</div>
+    </div>
+
+    <h2>flex-wrap: wrap-reverse → lines go upward</h2>
+    <div class="box" style="flex-wrap: wrap-reverse;">
+        <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+        <div class="item">4</div><div class="item">5</div><div class="item">6</div>
+    </div>
+</body>
+</html>

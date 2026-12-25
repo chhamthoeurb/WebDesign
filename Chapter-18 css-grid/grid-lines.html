@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Lines, grid-column, grid-row</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <link rel="stylesheet" href="css/lines.css">
+</head>
+<body>
+    <!-- Grid 4 ជួរឈរ × 3 ជួរដេក ; បន្ទាត់លេខ 1–5 (ឈរ) និង 1–4 (ដេក) -->
+    <div class="grid board">
+        <div class="cell hero">A — grid-column: 1 / 4</div>
+        <div class="cell side">B — grid-row: 1 / 3; grid-column: 4</div>
+        <div class="cell wide">C — grid-column: span 2</div>
+        <div class="cell">D</div>
+        <div class="cell full">E — grid-column: 1 / -1 (full width)</div>
+    </div>
+</body>
+</html>

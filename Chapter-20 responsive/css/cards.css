@@ -1,0 +1,27 @@
+/* css/cards.css — Responsive Cards (Mobile-first) */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; font-family: Arial, sans-serif; color: #263238; background-color: #F5F7FA; }
+h1 { margin: 0 0 12px; }
+
+/* Mobile (លំនាំដើម)៖ Card ជាប្រអប់តូច រូបភាពនៅខាងឆ្វេង */
+.cards { display: grid; gap: 12px; }
+.card {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+}
+.card img { width: 100%; height: 100%; object-fit: cover; }
+.card-body { padding: 10px 14px; }
+.card h2 { margin: 0; font-size: 17px; }
+.card p { margin: 2px 0 6px; font-size: 13px; color: #78909C; }
+.card a { color: #E65100; font-weight: bold; }
+
+/* Tablet ឡើងទៅ (≥ 640px)៖ Cards ជា Grid, រូបភាពនៅខាងលើ */
+@media (min-width: 640px) {
+    .cards { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card { grid-template-columns: 1fr; }
+    .card img { height: 150px; }
+    .card-body { padding: 16px; }
+}

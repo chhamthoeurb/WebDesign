@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">◆ Mekong<b>Shop</b></div>
+            <nav>
+                <a class="active" href="#">▦ Dashboard</a>
+                <a href="#">🛒 Orders</a>
+                <a href="#">📦 Products</a>
+                <a href="#">👥 Customers</a>
+                <a href="#">⚙ Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <h1>Dashboard</h1>
+            <input type="search" placeholder="Search orders…" aria-label="Search orders">
+            <div class="user">SD</div>
+        </header>
+
+        <!-- Main = Grid ទីពីរ (Nested Grid) -->
+        <main class="content">
+            <section class="kpi"><p>Revenue</p><strong>$12,480</strong><span class="up">▲ 12%</span></section>
+            <section class="kpi"><p>Orders</p><strong>356</strong><span class="up">▲ 8%</span></section>
+            <section class="kpi"><p>Customers</p><strong>1,204</strong><span class="up">▲ 3%</span></section>
+            <section class="kpi"><p>Refunds</p><strong>12</strong><span class="down">▼ 2%</span></section>
+
+            <section class="panel chart">
+                <h2>Sales this week</h2>
+                <div class="bars">
+                    <div style="--h: 45%"><span>Mon</span></div>
+                    <div style="--h: 62%"><span>Tue</span></div>
+                    <div style="--h: 38%"><span>Wed</span></div>
+                    <div style="--h: 80%"><span>Thu</span></div>
+                    <div style="--h: 70%"><span>Fri</span></div>
+                    <div style="--h: 95%"><span>Sat</span></div>
+                    <div style="--h: 55%"><span>Sun</span></div>
+                </div>
+            </section>
+
+            <section class="panel top">
+                <h2>Top products</h2>
+                <ol>
+                    <li>Kampot Pepper <b>128</b></li>
+                    <li>Krama Scarf <b>96</b></li>
+                    <li>Mondulkiri Coffee <b>81</b></li>
+                    <li>Silk Fabric <b>40</b></li>
+                </ol>
+            </section>
+
+            <section class="panel orders">
+                <h2>Latest orders</h2>
+                <table>
+                    <thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th></tr></thead>
+                    <tbody>
+                        <tr><td>#1042</td><td>Sok Dara</td><td>$32.00</td><td><span class="tag paid">Paid</span></td></tr>
+                        <tr><td>#1041</td><td>Chan Sreymom</td><td>$8.50</td><td><span class="tag wait">Pending</span></td></tr>
+                        <tr><td>#1040</td><td>Lim Vanna</td><td>$54.00</td><td><span class="tag paid">Paid</span></td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

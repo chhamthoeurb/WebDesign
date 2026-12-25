@@ -1,0 +1,23 @@
+/* css/intro.css — Grid Container, Columns, Rows, gap */
+
+/* ១. ជួរឈរ ៣ ស្មើគ្នា ; ជួរដេកបង្កើតដោយស្វ័យប្រវត្តិ */
+.g1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+}
+
+/* ២. លាយឯកតា៖ px ថេរ + fr ចែកចន្លោះសល់ (1 : 2) */
+.g2 {
+    display: grid;
+    grid-template-columns: 200px 1fr 2fr;
+    gap: 8px;
+}
+
+/* ៣. repeat() + កម្ពស់ជួរដេក + row-gap column-gap */
+.g3 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 60px 100px;
+    gap: 12px 20px;
+}

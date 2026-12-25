@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Card Layout</title>
+    <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+    <!-- Toolbar៖ ចំណងជើង + Filters + Sort -->
+    <div class="toolbar">
+        <h1>Made in Cambodia</h1>
+        <div class="filters">
+            <a class="chip active" href="#">All</a>
+            <a class="chip" href="#">Bags</a>
+            <a class="chip" href="#">Textiles</a>
+            <a class="chip" href="#">Food</a>
+            <a class="chip" href="#">Art</a>
+        </div>
+        <label class="sort">Sort
+            <select><option>Popular</option><option>Price: low to high</option></select>
+        </label>
+    </div>
+
+    <!-- Product list៖ flex-wrap -->
+    <section class="products">
+        <article class="card">
+            <div class="card-media">
+                <img src="images/backpack.svg" alt="Orange canvas backpack">
+                <span class="badge">New</span>
+            </div>
+            <div class="card-body">
+                <p class="card-cat">Bags</p>
+                <h2 class="card-title">Canvas Backpack</h2>
+                <p class="card-text">Strong cotton canvas with two pockets.</p>
+                <div class="card-footer">
+                    <span class="price">$24.00</span>
+                    <a class="add" href="#">Add</a>
+                </div>
+            </div>
+        </article>
+        <article class="card">
+            <div class="card-media">
+                <img src="images/scarf.svg" alt="Red and white krama scarf">
+            </div>
+            <div class="card-body">
+                <p class="card-cat">Textiles</p>
+                <h2 class="card-title">Krama Scarf</h2>
+                <p class="card-text">Hand-woven in Takeo province. Soft cotton, useful as a scarf, a towel or a bag for the market.</p>
+                <div class="card-footer">
+                    <span class="price">$8.50</span>
+                    <a class="add" href="#">Add</a>
+                </div>
+            </div>
+        </article>
+        <article class="card">
+            <div class="card-media">
+                <img src="images/coffee.svg" alt="Bag of Mondulkiri coffee">
+                <span class="badge">Best seller</span>
+            </div>
+            <div class="card-body">
+                <p class="card-cat">Food</p>
+                <h2 class="card-title">Mondulkiri Coffee</h2>
+                <p class="card-text">250 g, medium roast.</p>
+                <div class="card-footer">
+                    <span class="price">$6.00</span>
+                    <a class="add" href="#">Add</a>
+                </div>
+            </div>
+        </article>
+        <article class="card">
+            <div class="card-media">
+                <img src="images/silk.svg" alt="Purple silk fabric">
+            </div>
+            <div class="card-body">
+                <p class="card-cat">Textiles</p>
+                <h2 class="card-title">Silk Fabric</h2>
+                <p class="card-text">Golden silk from Takeo, 2 metres.</p>
+                <div class="card-footer">
+                    <span class="price">$35.00</span>
+                    <a class="add" href="#">Add</a>
+                </div>
+            </div>
+        </article>
+        <article class="card">
+            <div class="card-media">
+                <img src="images/pepper.svg" alt="Jar of Kampot pepper">
+                <span class="badge">-15%</span>
+            </div>
+            <div class="card-body">
+                <p class="card-cat">Food</p>
+                <h2 class="card-title">Kampot Pepper</h2>
+                <p class="card-text">Black pepper, 100 g jar. Famous around the world for its strong, fresh taste.</p>
+                <div class="card-footer">
+                    <span class="price">$7.50</span>
+                    <a class="add" href="#">Add</a>
+                </div>
+            </div>
+        </article>
+        <article class="card">
+            <div class="card-media">
+                <img src="images/angkor.svg" alt="Angkor Wat sunrise print">
+            </div>
+            <div class="card-body">
+                <p class="card-cat">Art</p>
+                <h2 class="card-title">Angkor Print</h2>
+                <p class="card-text">A3 art print on thick paper.</p>
+                <div class="card-footer">
+                    <span class="price">$12.00</span>
+                    <a class="add" href="#">Add</a>
+                </div>
+            </div>
+        </article>
+    </section>
+</body>
+</html>

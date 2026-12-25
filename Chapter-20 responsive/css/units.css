@@ -1,0 +1,17 @@
+/* css/units.css — Responsive Units */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; font-family: Arial, sans-serif; color: #263238; }
+.row { margin-bottom: 10px; }
+.tag { display: block; font-family: "Courier New", monospace; font-size: 13px; font-weight: bold; margin-bottom: 4px; }
+.bar { height: 26px; border-radius: 6px; }
+
+.fixed   { width: 600px;  background-color: #C62828; }   /* ថេរ ; អាចលើសអេក្រង់តូច */
+.percent { width: 60%;    background-color: #1565C0; }   /* 60% នៃ Element មេ */
+.vw      { width: 50vw;   background-color: #00897B; }   /* 50% នៃទទឹងអេក្រង់ */
+.minfn   { width: min(600px, 100%); background-color: #6A1B9A; } /* តូចជាងគេក្នុងពីរ */
+
+/* clamp(min, preferred, max)៖ ទំហំអក្សរបត់បែន ប៉ុន្តែមានដែនកំណត់ */
+.fluid { font-size: clamp(1.5rem, 4vw, 3rem); color: #0D47A1; margin: 16px 0 8px; }
+
+/* ch = ទទឹងតួលេខ 0 ; ល្អសម្រាប់ប្រវែងបន្ទាត់ */
+.measure { max-width: 65ch; line-height: 1.6; }

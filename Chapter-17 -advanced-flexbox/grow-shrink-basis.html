@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex-grow, flex-shrink, flex-basis</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <link rel="stylesheet" href="css/sizing.css">
+</head>
+<body>
+    <h2>flex-grow: 0 | 1 | 2 — share the free space</h2>
+    <div class="box">
+        <div class="item g0">grow 0</div>
+        <div class="item g1">grow 1</div>
+        <div class="item g2">grow 2</div>
+    </div>
+
+    <h2>flex-shrink: 1 | 0 — container too small (420px)</h2>
+    <div class="box small">
+        <div class="item s1">shrink 1</div>
+        <div class="item s0">shrink 0</div>
+        <div class="item s1">shrink 1</div>
+    </div>
+
+    <h2>flex-basis: 100px | 200px | auto</h2>
+    <div class="box">
+        <div class="item b100">basis 100px</div>
+        <div class="item b200">basis 200px</div>
+        <div class="item">auto</div>
+    </div>
+
+    <h2>Common shorthand: flex: 1 (equal columns)</h2>
+    <div class="box">
+        <div class="item f1">flex: 1</div>
+        <div class="item f1">flex: 1</div>
+        <div class="item f1">flex: 1 — longer text here</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mekong Market — Handmade in Cambodia</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <!-- ===== 1. Header (Flexbox) ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#">Mekong<span>Market</span></a>
+            <nav class="nav">
+                <a href="#shop">Shop</a>
+                <a href="#features">Why us</a>
+                <a href="#stories">Stories</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a class="btn btn-small" href="#shop">Cart (2)</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== 2. Hero (Grid ២ ជួរឈរ) ===== -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">Handmade in Cambodia</p>
+                    <h1>Beautiful things made by local families</h1>
+                    <p class="lead">Bags, krama, silk and Kampot pepper — bought directly from
+                       the people who make them.</p>
+                    <div class="hero-actions">
+                        <a class="btn" href="#shop">Shop now</a>
+                        <a class="btn btn-outline" href="#stories">Our story</a>
+                    </div>
+                </div>
+                <img class="hero-image" src="images/hero.svg" alt="Handmade bag and krama scarf">
+            </div>
+        </section>
+
+        <!-- ===== 3. Features (Grid auto-fit) ===== -->
+        <section class="section" id="features">
+            <div class="container">
+                <h2 class="section-title">Why shop with us</h2>
+                <div class="features">
+                    <article class="feature"><span class="icon">🤝</span><h3>Fair price</h3><p>Makers receive 70% of every sale.</p></article>
+                    <article class="feature"><span class="icon">🚚</span><h3>Fast delivery</h3><p>Two days anywhere in Phnom Penh.</p></article>
+                    <article class="feature"><span class="icon">💳</span><h3>Easy payment</h3><p>Pay by KHQR, card or cash.</p></article>
+                    <article class="feature"><span class="icon">♻️</span><h3>Eco friendly</h3><p>Natural materials, no plastic.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 4. Products (Grid + Flexbox ក្នុង Card) ===== -->
+        <section class="section section-alt" id="shop">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title">Best sellers</h2>
+                    <a href="#">View all →</a>
+                </div>
+                <div class="products">
+                    <article class="product">
+                        <img src="images/backpack.svg" alt="Orange canvas backpack">
+                        <div class="product-body"><h3>Canvas Backpack</h3><p class="price">$24.00</p><a class="btn btn-small" href="#">Add</a></div>
+                    </article>
+                    <article class="product">
+                        <img src="images/scarf.svg" alt="Red krama scarf">
+                        <div class="product-body"><h3>Krama Scarf</h3><p class="price">$8.50</p><a class="btn btn-small" href="#">Add</a></div>
+                    </article>
+                    <article class="product">
+                        <img src="images/silk.svg" alt="Purple silk fabric">
+                        <div class="product-body"><h3>Silk Fabric</h3><p class="price">$35.00</p><a class="btn btn-small" href="#">Add</a></div>
+                    </article>
+                    <article class="product">
+                        <img src="images/pepper.svg" alt="Kampot pepper jar">
+                        <div class="product-body"><h3>Kampot Pepper</h3><p class="price">$7.50</p><a class="btn btn-small" href="#">Add</a></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 5. Story / Testimonial (Grid ២ ជួរឈរ) ===== -->
+        <section class="section" id="stories">
+            <div class="container story">
+                <img src="images/angkor.svg" alt="Sunrise over Angkor Wat">
+                <blockquote>
+                    <p>“Selling online means my daughters can stay in school. Our scarves now go
+                       to customers all over the country.”</p>
+                    <cite>— Srey Pov, weaver from Takeo</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- ===== 6. Call to action (Full-bleed) ===== -->
+        <section class="cta">
+            <div class="container cta-inner">
+                <h2>Get 10% off your first order</h2>
+                <form class="signup">
+                    <input type="email" placeholder="Your email" aria-label="Your email">
+                    <button class="btn btn-light" type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== 7. Footer (Grid 2fr 1fr 1fr 1fr) ===== -->
+    <footer class="site-footer" id="contact">
+        <div class="container footer-grid">
+            <div><a class="logo" href="#">Mekong<span>Market</span></a><p>Handmade products from Cambodian families since 2020.</p></div>
+            <div><h4>Shop</h4><a href="#">Bags</a><a href="#">Textiles</a><a href="#">Food</a></div>
+            <div><h4>Help</h4><a href="#">Delivery</a><a href="#">Returns</a><a href="#">FAQ</a></div>
+            <div><h4>Contact</h4><p>Street 240, Phnom Penh<br>012 345 678</p></div>
+        </div>
+        <p class="container copyright">&copy; 2026 Mekong Market</p>
+    </footer>
+</body>
+</html>

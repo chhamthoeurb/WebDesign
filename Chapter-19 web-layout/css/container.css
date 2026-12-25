@@ -1,0 +1,22 @@
+/* css/container.css */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #263238; }
+.band { padding: 28px 0; }
+.band p { margin: 0; padding: 16px; border-radius: 8px; font-weight: bold; }
+
+/* ១. Full-width */
+.full { background-color: #E3F2FD; }
+.full p { background-color: #1565C0; color: #FFFFFF; border-radius: 0; }
+
+/* ២. Container៖ ទទឹងអតិបរមា + កណ្តាល + padding ចំហៀង */
+.container {
+    width: 100%;
+    max-width: 960px;
+    margin-inline: auto;          /* = margin-left: auto; margin-right: auto */
+    padding-inline: 24px;         /* ចន្លោះលើទូរស័ព្ទ */
+}
+.band .container p { background-color: #00897B; color: #FFFFFF; }
+
+/* ៣. Full-bleed */
+.bleed { background-image: linear-gradient(90deg, #E65100, #FF8F00); }
+.bleed .container p { background-color: rgba(255, 255, 255, 0.92); color: #E65100; }

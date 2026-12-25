@@ -1,0 +1,131 @@
+/* =========================================================
+   responsive.css — Mobile-first version (Lab Solution)
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;               /* ✓ Responsive images */
+    height: auto;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #263238;
+}
+
+/* ✓ Container បត់បែន ជំនួស width: 1100px */
+.header,
+.hero,
+.tours {
+    width: min(1100px, 100% - 32px);
+    margin-inline: auto;
+}
+
+/* ---------- Mobile (លំនាំដើម) ---------- */
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 12px;
+}
+
+.logo { font-size: 1.4rem; font-weight: bold; color: #263238; text-decoration: none; }
+.logo span { color: #E65100; }
+
+/* Menu៖ ☰ លើទូរស័ព្ទ */
+.menu-toggle {
+    padding: 6px 12px;
+    border: 1px solid #CFD8DC;
+    border-radius: 8px;
+    font-size: 1.3rem;
+    background: none;
+    cursor: pointer;
+}
+
+.nav {
+    display: none;                 /* លាក់រហូតដល់ចុច ☰ */
+    flex-basis: 100%;              /* ជួរថ្មី ពេញទទឹង */
+    flex-direction: column;
+    margin-top: 8px;
+}
+
+.nav.open {
+    display: flex;
+}
+
+.nav a {
+    padding: 12px 4px;             /* ✓ Touch target ធំ */
+    border-top: 1px solid #ECEFF1;
+    color: #546E7A;
+    text-decoration: none;
+}
+
+.hero {
+    display: grid;
+    gap: 24px;
+    padding-block: 24px;
+}
+
+.hero h1 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 6vw, 3.4rem);   /* ✓ Responsive typography */
+    line-height: 1.15;
+}
+
+.hero p { font-size: 1.1rem; }
+
+.btn {
+    display: block;                /* ✓ ប៊ូតុងពេញទទឹងលើទូរស័ព្ទ */
+    padding: 14px 28px;
+    border-radius: 10px;
+    text-align: center;
+    color: #FFFFFF;
+    background-color: #E65100;
+    text-decoration: none;
+}
+
+.tours { padding-block: 24px; }
+
+.tour-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));   /* ✓ 1 → 2 → 3 */
+    gap: 20px;
+}
+
+.tour img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.tour h3 { margin: 12px 0 4px; }
+.tour p { margin: 0; color: #78909C; }
+
+.footer { padding: 24px 16px; text-align: center; color: #FFFFFF; background-color: #263238; }
+
+/* ---------- Tablet ឡើងទៅ (≥ 768px) ---------- */
+@media (min-width: 768px) {
+    .menu-toggle { display: none; }        /* លាក់ ☰ */
+    .nav { display: flex; flex-basis: auto; flex-direction: row; gap: 28px; margin: 0; }
+    .nav a { padding: 0; border: none; }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 40px;
+        padding-block: 48px;
+    }
+
+    .btn { display: inline-block; }
+}

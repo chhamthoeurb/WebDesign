@@ -1,0 +1,161 @@
+/* =========================================================
+   products.css — Responsive Product Card Layout (Chapter 17 Lab)
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    color: #263238;
+    background-color: #F5F7FA;
+}
+
+/* ---------- 1. Toolbar ---------- */
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;               /* លើទូរស័ព្ទ ធ្លាក់ជាជួរថ្មី */
+    align-items: center;
+    gap: 12px 24px;
+    margin-bottom: 20px;
+}
+
+.toolbar h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chip {
+    padding: 6px 14px;
+    border: 1px solid #CFD8DC;
+    border-radius: 999px;
+    font-size: 14px;
+    color: #455A64;
+    text-decoration: none;
+    background-color: #FFFFFF;
+}
+
+.chip.active {
+    color: #FFFFFF;
+    border-color: #E65100;
+    background-color: #E65100;
+}
+
+.sort {
+    margin-left: auto;             /* រុញទៅខាងស្តាំ */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.sort select {
+    padding: 6px 8px;
+    border: 1px solid #CFD8DC;
+    border-radius: 8px;
+}
+
+/* ---------- 2. Product list ---------- */
+.products {
+    display: flex;
+    flex-wrap: wrap;               /* ធ្លាក់ជាជួរថ្មីពេលគ្មានកន្លែង */
+    gap: 20px;
+}
+
+/* ---------- 3. Card ---------- */
+.card {
+    flex: 1 1 240px;               /* grow 1, shrink 1, basis 240px */
+    max-width: 360px;              /* ជួរចុងក្រោយមិនធំពេក */
+    display: flex;
+    flex-direction: column;        /* Media ▸ Body ជាជួរឈរ */
+    overflow: hidden;
+    border-radius: 14px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.card-media {
+    position: relative;
+}
+
+.card-media img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #FFFFFF;
+    background-color: #C62828;
+}
+
+.card-body {
+    flex: 1;                       /* ពង្រីកពេញកម្ពស់ Card */
+    display: flex;
+    flex-direction: column;
+    padding: 16px 18px 18px;
+}
+
+.card-cat {
+    margin: 0;
+    font-size: 12px;
+    color: #78909C;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-title {
+    margin: 4px 0 6px;
+    font-size: 18px;
+}
+
+.card-text {
+    margin: 0 0 14px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #607D8B;
+}
+
+/* Footer នៅខាងក្រោម Card ជានិច្ច */
+.card-footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #E65100;
+}
+
+.add {
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #FFFFFF;
+    background-color: #263238;
+}
+
+.add:hover {
+    background-color: #E65100;
+}

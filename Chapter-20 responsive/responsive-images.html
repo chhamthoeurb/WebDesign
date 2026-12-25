@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Images</title>
+    <link rel="stylesheet" href="css/images.css">
+</head>
+<body>
+    <!-- ១. Fluid image៖ មិនដែលធំជាងមេ -->
+    <h2>1. max-width: 100%</h2>
+    <img class="fluid" src="images/temple-1200.svg" alt="Temple at sunset">
+
+    <!-- ២. srcset + sizes៖ Browser ជ្រើស File ដែលសមនឹងអេក្រង់ -->
+    <h2>2. srcset + sizes (resolution switching)</h2>
+    <img class="fluid"
+         src="images/temple-800.svg"
+         srcset="images/temple-400.svg 400w,
+                 images/temple-800.svg 800w,
+                 images/temple-1200.svg 1200w"
+         sizes="(max-width: 600px) 100vw, 50vw"
+         alt="Temple at sunset">
+
+    <!-- ៣. <picture>៖ រូបភាពខុសគ្នាតាមអេក្រង់ (art direction) -->
+    <h2>3. &lt;picture&gt; (art direction)</h2>
+    <picture>
+        <source media="(max-width: 600px)" srcset="images/temple-square.svg">
+        <img class="fluid" src="images/temple-800.svg" alt="Temple at sunset">
+    </picture>
+
+    <!-- ៤. aspect-ratio + object-fit -->
+    <h2>4. aspect-ratio: 16 / 9 + object-fit: cover</h2>
+    <img class="ratio" src="images/temple-square.svg" alt="Temple, cropped to 16:9">
+</body>
+</html>

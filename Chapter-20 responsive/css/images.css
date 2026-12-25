@@ -1,0 +1,21 @@
+/* css/images.css — Responsive Images */
+body { margin: 0; padding: 16px; font-family: Arial, sans-serif; color: #263238; max-width: 900px; }
+h2 { font-size: 15px; margin: 18px 0 6px; }
+
+/* រូបភាពរួញតាម Element មេ ហើយរក្សាសមាមាត្រ */
+.fluid {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* កំណត់សមាមាត្រ ហើយកាត់រូបឱ្យពេញ */
+.ratio {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+}

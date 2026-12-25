@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-width vs Container Layout</title>
+    <link rel="stylesheet" href="css/container.css">
+</head>
+<body>
+    <!-- ១. Full-width៖ ផ្ទៃខាងក្រោយ និងខ្លឹមសារ ពេញអេក្រង់ -->
+    <section class="band full">
+        <p>Full-width: background and content stretch edge to edge.</p>
+    </section>
+
+    <!-- ២. Container៖ ខ្លឹមសារ max-width នៅកណ្តាល -->
+    <section class="band">
+        <div class="container">
+            <p>Container: content is centered with max-width 960px.</p>
+        </div>
+    </section>
+
+    <!-- ៣. Full-bleed៖ ផ្ទៃពេញអេក្រង់ ប៉ុន្តែខ្លឹមសារក្នុង Container -->
+    <section class="band bleed">
+        <div class="container">
+            <p>Full-bleed: full-width background + contained content (most common).</p>
+        </div>
+    </section>
+</body>
+</html>

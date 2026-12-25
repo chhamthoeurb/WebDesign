@@ -1,0 +1,23 @@
+/* css/problems.css — បញ្ហាទូទៅរបស់ Flexbox និងដំណោះស្រាយ */
+.pair { display: flex; gap: 16px; }
+.pair > .box { flex: 1; min-width: 0; }
+.row { display: flex; gap: 8px; align-items: center; }
+.row p { margin: 0; font-size: 13px; }
+
+/* ១. Flex Item មាន min-width: auto ; អត្ថបទវែងមិនរួញ */
+.text { flex: 1; }
+.fix {
+    min-width: 0;                /* អនុញ្ញាតឱ្យរួញ */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ២. រូបភាព/Avatar រួញ ព្រោះ flex-shrink: 1 */
+.avatar { width: 48px; height: 48px; border-radius: 50%; background-color: #FFB300; }
+.no-shrink { flex-shrink: 0; }
+
+/* ៣. ជួរចុងក្រោយ Items តិច ធ្វើឱ្យវាធំពេក */
+.wrap { display: flex; flex-wrap: wrap; gap: 6px; }
+.wrap .item { flex: 1 1 90px; }
+.limit .item { max-width: calc(33.333% - 4px); }   /* កំណត់ទទឹងអតិបរមា */

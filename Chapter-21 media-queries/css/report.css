@@ -1,0 +1,30 @@
+/* css/report.css — Test Report (Mobile-first) */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #263238; background-color: #F5F7FA; }
+.report { width: min(900px, 100% - 24px); margin: 16px auto; padding: 20px; border-radius: 14px; background-color: #FFFFFF; }
+.report-head h1 { margin: 0; font-size: clamp(1.4rem, 4vw, 2rem); color: #0D47A1; }
+.report-head p { margin: 4px 0 0; color: #607D8B; }
+h2 { font-size: 17px; margin: 22px 0 10px; }
+
+.devices { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.device { display: grid; justify-items: center; padding: 14px; border: 1px solid #E0E0E0; border-radius: 12px; text-align: center; }
+.device span { font-size: 28px; }
+.device small { color: #78909C; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px; border-bottom: 1px solid #ECEFF1; text-align: center; }
+th:first-child, td:first-child { text-align: left; }
+th { color: #607D8B; font-weight: normal; }
+.ok   { color: #2E7D32; font-weight: bold; }
+.bad  { color: #C62828; font-weight: bold; background-color: #FFEBEE; }
+.na   { color: #B0BEC5; }
+.todo { font-weight: bold; color: #827717; background-color: #FFF59D; }
+
+.issues { padding-left: 20px; line-height: 1.7; }
+.issues em { color: #2E7D32; }
+.todo-item { background-color: #FFF59D; }
+
+@media (min-width: 768px) {
+    .report { padding: 32px; }
+}

@@ -1,0 +1,30 @@
+/* css/min-max.css — Rule ពណ៌ប្រផេះ = មិនដំណើរការ ; ពណ៌ = ដំណើរការ */
+body { margin: 0; padding: 16px; font-family: "Courier New", monospace; font-size: 14px; }
+.rule { margin: 0 0 8px; padding: 12px; border-radius: 8px; color: #90A4AE; background-color: #ECEFF1; }
+.rule::after { content: "  ✗ not active"; }
+
+@media (min-width: 768px) {
+    .a { color: #FFFFFF; background-color: #1565C0; }
+    .a::after { content: "  ✓ active"; }
+}
+
+@media (max-width: 767px) {
+    .b { color: #FFFFFF; background-color: #E65100; }
+    .b::after { content: "  ✓ active"; }
+}
+
+/* and៖ លក្ខខណ្ឌទាំងពីរត្រូវពិត */
+@media (min-width: 600px) and (max-width: 1023px) {
+    .c { color: #FFFFFF; background-color: #2E7D32; }
+    .c::after { content: "  ✓ active"; }
+}
+
+@media (orientation: landscape) {
+    .d { color: #FFFFFF; background-color: #6A1B9A; }
+    .d::after { content: "  ✓ active"; }
+}
+
+@media (hover: hover) {
+    .e { color: #FFFFFF; background-color: #00897B; }
+    .e::after { content: "  ✓ active"; }
+}

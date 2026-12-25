@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Common Flexbox Problems</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <link rel="stylesheet" href="css/problems.css">
+</head>
+<body>
+    <!-- បញ្ហាទី១៖ អត្ថបទវែងរុញ Item ឱ្យលើស -->
+    <h2>1. Long text overflows (left) — fixed with min-width: 0 (right)</h2>
+    <div class="pair">
+        <div class="box row"><div class="item">Icon</div><div class="item text">https://www.example.com/a-very-long-url-without-spaces</div></div>
+        <div class="box row"><div class="item">Icon</div><div class="item text fix">https://www.example.com/a-very-long-url-without-spaces</div></div>
+    </div>
+
+    <!-- បញ្ហាទី២៖ រូបភាពរួញ -->
+    <h2>2. Avatar shrinks (left) — fixed with flex-shrink: 0 (right)</h2>
+    <div class="pair">
+        <div class="box row"><div class="avatar"></div><p>A long comment that takes a lot of space and squeezes the avatar circle into an oval shape.</p></div>
+        <div class="box row"><div class="avatar no-shrink"></div><p>A long comment that takes a lot of space and squeezes the avatar circle into an oval shape.</p></div>
+    </div>
+
+    <!-- បញ្ហាទី៣៖ ជួរចុងក្រោយ -->
+    <h2>3. Last row stretches (left) — fixed with max-width (right)</h2>
+    <div class="pair">
+        <div class="box wrap"><div class="item">1</div><div class="item">2</div><div class="item">3</div><div class="item">4</div><div class="item">5</div></div>
+        <div class="box wrap limit"><div class="item">1</div><div class="item">2</div><div class="item">3</div><div class="item">4</div><div class="item">5</div></div>
+    </div>
+</body>
+</html>

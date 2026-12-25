@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Units</title>
+    <link rel="stylesheet" href="css/units.css">
+</head>
+<body>
+    <div class="row"><span class="tag">width: 600px</span><div class="bar fixed"></div></div>
+    <div class="row"><span class="tag">width: 60%</span><div class="bar percent"></div></div>
+    <div class="row"><span class="tag">width: 50vw</span><div class="bar vw"></div></div>
+    <div class="row"><span class="tag">width: min(600px, 100%)</span><div class="bar minfn"></div></div>
+
+    <h1 class="fluid">clamp(1.5rem, 4vw, 3rem)</h1>
+    <p class="measure">max-width: 65ch keeps this paragraph easy to read on a wide screen,
+       because each line holds about sixty-five characters instead of running across
+       the whole monitor.</p>
+</body>
+</html>
